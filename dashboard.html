@@ -130,7 +130,7 @@ function rep(){var m=RM||td().slice(0,7);return'<label>Month</label><input type=
 function rpDlg(){var m=RM||td().slice(0,7),d=document.getElementById("dlg");d.innerHTML='<div style="text-align:center"><b style="font-size:18px">WISDOM EMPIRE</b><br><small>Monthly Report</small></div><hr>'+rbody(m)+'<p style="text-align:center;font-size:11px;color:#888">Developed by Mohsin</p><div class="row np"><button class="b g" onclick="dlg.close()">Close</button><button class="b" onclick="print()">Print</button></div>';d.showModal()}
 var WHO="";
 function pwd(id){var t=T().find(function(x){return x.id==id}),v=prompt("New password for "+t.n+" (min 4 characters)");if(!v||v.length<4){alert("Password must be at least 4 characters");return}t.pw=hp(v);save();alert("Password saved");KP=1;go("s")}
-function tlogin(){var t=T().find(function(x){return x.id==document.getElementById("lu").value});if(t&&t.pw&&hp(document.getElementById("lp").value)==t.pw){R="t";WHO=t.id;enter()}else alert("Wrong password")}
+function tlogin(){var t=T().find(function(x){return x.id==document.getElementById("lu").value});if(t&&t.pw&&hp(document.getElementById("lp").value)==t.pw){R=(t.ty=="Staff")?"s":"t";WHO=t.id;enter()}else alert("Wrong password")}
 function bkPin(){var v=prompt("New Teacher PIN (4 digits)");if(!/^\d{4}$/.test(v||"")){alert("PIN must be 4 digits");return}var P=PN()||{};if(hp(v)==P.o||hp(v)==P.s){alert("Use a different PIN");return}P.t=hp(v);try{localStorage.setItem("we_pin",JSON.stringify(P))}catch(e){}alert("Teacher PIN saved")}
 function hp(s){var h=5381,i;for(i=0;i<s.length;i++)h=((h*33)^s.charCodeAt(i))>>>0;return"p"+h}
 function PN(){try{return JSON.parse(localStorage.getItem("we_pin"))}catch(e){return null}}
