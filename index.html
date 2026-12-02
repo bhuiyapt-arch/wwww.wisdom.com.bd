@@ -119,6 +119,13 @@ nav button.on{color:#fff;background:linear-gradient(135deg,#5b5ee8aa,#8b5cf6aa)}
 @keyframes sgl{50%{box-shadow:0 0 32px #8b5cf6cc,0 0 80px #d946ef66,inset 0 1px 0 #fff6}}
 .b.stf:after{background:conic-gradient(from var(--a),transparent 0 62%,#a78bfa 80%,#fff 93%,transparent 100%);filter:drop-shadow(0 0 6px #8b5cf6)}
 .nb{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:0 0 16px;padding:20px 22px;border-radius:24px;background:linear-gradient(135deg,#5b5ee8cc,#8b5cf699 60%,#2dd4bf77);border:1px solid #ffffff55;box-shadow:0 18px 44px #5b5ee855,inset 0 1px 0 #ffffff66}.nb b{display:block;font:700 18px Sora,sans-serif}.nb span{font-size:14px;opacity:.92}
+.hero .row{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:480px}.hero .row .b{width:100%;padding:14px 10px;font-size:14px;line-height:1.3;text-align:center}.hero .row .b:first-child,.hero .row .b:last-child{grid-column:1/-1}
+.an{--lc:#bcd0ff;--gc:#7c8cff66;--gc2:#5b5ee833;position:relative;border:1.5px solid #ffffff55;box-shadow:0 0 22px var(--gc),0 0 60px var(--gc2),inset 0 1px 0 #fff5;animation:tgq 4s ease-in-out infinite}
+.an.pr{--lc:#d8ccff;--gc:#8b5cf6aa;--gc2:#5b5ee866}
+.an:after{content:"";position:absolute;inset:-2px;border-radius:inherit;padding:2.5px;pointer-events:none;background:conic-gradient(from var(--a),transparent 0 62%,var(--lc) 82%,#fff 93%,transparent 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);animation:ra 4s linear infinite;filter:drop-shadow(0 0 6px var(--lc))}
+.an:hover{transform:none;animation:vib .45s ease-in-out 1,tgq 4s ease-in-out infinite;box-shadow:0 0 34px var(--gc),0 0 90px var(--gc2),inset 0 1px 0 #fff6}
+@keyframes tgq{50%{box-shadow:0 0 34px var(--gc),0 0 90px var(--gc2),inset 0 1px 0 #fff7}}
+@media(prefers-reduced-motion:reduce){.an:after{animation:none}.an{animation:none}}
 </style>
 </head>
 <body>
@@ -129,7 +136,7 @@ nav button.on{color:#fff;background:linear-gradient(135deg,#5b5ee8aa,#8b5cf6aa)}
  <div><span class="eb">✦ One Day School</span>
  <h1>Unlock your child’s <span class="gt">potential</span></h1>
  <p class="lead">Master the seven key areas of life. Welcome to the Wisdom Empire, an integrated educational hub where students unleash their wisdom within and craft their own empires.</p>
- <div class="row"><button class="b" data-go="enquire">Enquire now</button><button class="b g" data-go="kids">Life coaching for kids</button><button class="b g" data-go="admission">Admission form</button><a class="b g" href="nlp.html">What is NLP?</a></div></div>
+ <div class="row"><button class="b an pr" data-go="enquire">Enquire now</button><button class="b g an" data-go="kids">Life coaching for kids</button><a class="b g an" href="nlp.html">What is NLP?</a><button class="b g" data-go="admission">Admission form</button></div></div>
  <div><div class="pz" aria-hidden="true"><div>🌱</div><div>🧠</div><div>🗣️</div><div>💡</div></div></div>
 </div>
 <div class="st"><div><b>7</b>key areas of life</div><div><b>4</b>groups we teach</div><div><b>Free</b>community programs</div></div>
